@@ -50,7 +50,7 @@ og_image = "img/og.png"
 back_link_text = "Back"
 color_scheme = "auto"
 
-footer_copyright = "© 2017–2026 Malcolm Ramsay"
+footer_copyright = "© 2017–2027 Malcolm Ramsay"
 footer_credits = false
 
 not_found_error_text = "404 Not Found"
